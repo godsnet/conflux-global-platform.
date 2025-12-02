@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plain HTML - Vercel Web Analytics</title>
+    
+    <!-- 
+        For plain HTML sites, you can add the Vercel Analytics script tag directly.
+        No npm package installation needed.
+        
+        Option 1: Using the CDN (if available)
+        <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+        
+        Option 2: Self-hosted via npm package
+        Install @vercel/analytics and build, then reference the built file
+    -->
+</head>
+<body>
+    <div id="app">
+        <h1>Conflux Global Platform</h1>
+        <p>Plain HTML example with Vercel Web Analytics</p>
+    </div>
+    
+    <!-- Option 3: Use ES modules in modern browsers -->
+    <script type="module">
+        // This requires a build step or using import maps
+        import { inject } from 'https://cdn.jsdelivr.net/npm/@vercel/analytics@1/+esm';
+        inject();
+    </script>
+</body>
+</html>
